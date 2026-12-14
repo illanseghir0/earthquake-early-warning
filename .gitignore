@@ -1,0 +1,4 @@
+# Course data, downloaded at first run by get_data.m
+*.mat
+*.fig
+.DS_Store
