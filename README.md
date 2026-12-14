@@ -7,7 +7,7 @@ The building blocks of an earthquake early-warning system, applied to real accel
 2. **locate** the hypocenter from the arrival times (damped Gauss-Newton);
 3. **estimate the impact**: shaking intensity on the Japanese JMA scale at each station, and the local magnitude M_L.
 
-Digital signal processing course project (TS114), ENSEIRB-MATMECA, 1st year (spring 2025).
+Solo project for the digital signal processing course (TS114), ENSEIRB-MATMECA, 1st year (spring 2025).
 
 The button above opens the project in MATLAB Online, free with a MathWorks account. Press *Run* on `main.m` (a few seconds).
 The script downloads the course data from the [public course page](https://rtajan.github.io/ts114/) at first run. Only base MATLAB is needed: no toolbox.
